@@ -1,0 +1,49 @@
+{
+ "lumen_mm": 0.533,
+ "f_MHz": 1.389,
+ "k": 5889.750006730021,
+ "phi": {
+  "TheraSphere glass 25um": 0.613,
+  "SIR-Spheres resin 20um": 0.316,
+  "SIR-Spheres resin 32um": 0.316,
+  "SIR-Spheres resin 60um": 0.316,
+  "Luo2025 PMMA 100um": 0.262
+ },
+ "drift_ratio_vs_Luo_same_field": {
+  "TheraSphere glass 25um": 0.146,
+  "SIR-Spheres resin 20um": 0.048,
+  "SIR-Spheres resin 32um": 0.124,
+  "SIR-Spheres resin 60um": 0.435,
+  "Luo2025 PMMA 100um": 1.0
+ },
+ "force_ratio_vs_Luo_same_field": {
+  "TheraSphere glass 25um": 0.0366,
+  "SIR-Spheres resin 20um": 0.0097,
+  "SIR-Spheres resin 32um": 0.0396,
+  "SIR-Spheres resin 60um": 0.261,
+  "Luo2025 PMMA 100um": 1.0
+ },
+ "glass_settling_mm_s": 0.75,
+ "steering_TheraSphere_E100_Q5_L10": [
+  {
+   "offset_mm": 0.0,
+   "pct_within_25um": 100.0
+  },
+  {
+   "offset_mm": 0.05,
+   "pct_within_25um": 92.6
+  },
+  {
+   "offset_mm": 0.1,
+   "pct_within_25um": 82.8
+  },
+  {
+   "offset_mm": 0.15,
+   "pct_within_25um": 72.9
+  },
+  {
+   "offset_mm": 0.2,
+   "pct_within_25um": 63.1
+  }
+ ]
+}
